@@ -13536,6 +13536,18 @@
       "details": "Fully remote, worldwide eligibility explicitly stated; posted 8 Nov 2026, still listed 8 Dec 2026, no deadline stated; WordPress features with PHP/hooks/JS/HTML/CSS, WooCommerce checkout and plugin/theme conflict diagnosis, staging/Git/rollback; apply via form on posting page (CV, work links, timezone/availability, short troubleshooting example + three short technical scenarios)",
       "url": "https://jobs.aanasolutions.net/jobs/wordpress-developer-remote",
       "status": "open"
+    },
+    {
+      "id": 1136,
+      "dateFound": "2026-12-08",
+      "title": "Online Maths Tutor (IGCSE / A-Level / IB)",
+      "company": "The Vector Academy",
+      "category": "Teaching",
+      "locationType": "Remote",
+      "salary": null,
+      "details": "Remote, teach from home on Google Meet; IGCSE (0580, 0606), IB Maths AA/AI, A-Level/AS-Level; part-time, weekday evenings & weekends (Indian time); students in India & the Gulf; 1+ year tutoring experience; Bangladesh eligibility unconfirmed — no country restriction stated",
+      "url": "https://thevectoracademy.in/teach-maths-online/",
+      "status": "open"
     }
   ]
 }
