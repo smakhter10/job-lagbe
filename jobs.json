@@ -14496,6 +14496,90 @@
       "url": "https://jobmedia.com.bd/job/52496",
       "status": "check",
       "id": 1215
+    },
+    {
+      "dateFound": "2026-12-10",
+      "title": "Executive (Sales & Business Development)",
+      "company": "Manor IT Limited",
+      "category": "Client & Business",
+      "locationType": "Bangladesh",
+      "salary": null,
+      "details": "live-verified OPEN 2026-12-10 on Bdjobs, Dhaka, salary negotiable, deadline 26 Dec 2026, 3-5 yrs; OTT/cloud/digital solutions, full sales cycle, international client & vendor relationships; FLAG: asks for BBA in Marketing/Brand Management, he holds BSc CSE",
+      "url": "https://bdjobs.com/h/details/1560980?ln=1",
+      "status": "open",
+      "id": 1216
+    },
+    {
+      "dateFound": "2026-12-10",
+      "title": "Business Development Manager",
+      "company": "Cosmos Group",
+      "category": "Client & Business",
+      "locationType": "Bangladesh",
+      "salary": null,
+      "details": "live-verified OPEN 2026-12-10 on Bdjobs, Dhaka onsite, salary negotiable, deadline 12 Dec 2026, 3-4 yrs, male only; advertising/media sales, pitching campaign packages, account growth; FLAG: media/advertising sector, not IT",
+      "url": "https://jobs.bdjobs.com/jobdetails/?id=1555317&fcatId=0&ln=1",
+      "status": "open",
+      "id": 1217
+    },
+    {
+      "dateFound": "2026-12-10",
+      "title": "Manager, Sales",
+      "company": "foodpanda",
+      "category": "Client & Business",
+      "locationType": "Bangladesh",
+      "salary": null,
+      "details": "live-verified OPEN 2026-12-10 on foodpanda careers page, Dhaka onsite, salary not listed, no deadline stated, 3-5 yrs B2B sales; new Kitchens client acquisition + account management; FLAG: asks for BBA/Marketing degree, he holds BSc CSE",
+      "url": "https://careers.foodpanda.com/job/manager-sales-in-dhaka-bangladesh-jid-2688",
+      "status": "open",
+      "id": 1218
+    },
+    {
+      "dateFound": "2026-12-10",
+      "title": "Web Developer",
+      "company": "WPP Production",
+      "category": "WordPress & Web",
+      "locationType": "Bangladesh",
+      "salary": null,
+      "details": "live-verified OPEN 2026-12-10 on WPP careers (Inkscroll), Dhaka onsite, salary not listed, no deadline stated, 4-5 yrs front-end; HTML5/CSS3/JS, WordPress/Webflow CMS, React preferred; FLAG: front-end/design-heavy, WordPress is one CMS among others",
+      "url": "https://app.inkscroll.com/positions/1069537-web-developer-283",
+      "status": "open",
+      "id": 1219
+    },
+    {
+      "dateFound": "2026-12-10",
+      "title": "Senior Web Developer",
+      "company": "WPP Production",
+      "category": "WordPress & Web",
+      "locationType": "Bangladesh",
+      "salary": null,
+      "details": "live-verified OPEN 2026-12-10 on WPP careers (Inkscroll), Dhaka onsite, salary not listed, published 24 Nov 2026, 5+ yrs full-stack; React/Next.js, Node/PHP/Python, REST APIs, MongoDB, Git, WordPress/Drupal/Shopify CMS experience",
+      "url": "https://app.inkscroll.com/positions/1714795-senior-web-developer",
+      "status": "open",
+      "id": 1220
+    },
+    {
+      "dateFound": "2026-12-10",
+      "title": "CampusPress Sales & Account Specialist",
+      "company": "CampusPress (Incsub, LLC)",
+      "category": "Client & Business",
+      "locationType": "Remote",
+      "salary": null,
+      "details": "live-verified OPEN 2026-12-10 on jobs.wordpress.net, posted 2 Dec 2026, fully remote worldwide (location unimportant), salary not listed; 2+ yrs B2B SaaS sales, WordPress Multisite, rotating shifts incl. US hours; FLAG: US higher-education industry knowledge preferred; apply via task sheet on the posting page",
+      "url": "https://jobs.wordpress.net/job/campuspress-sales-account-specialist/",
+      "status": "open",
+      "id": 1221
+    },
+    {
+      "dateFound": "2026-12-10",
+      "title": "WordPress Developer (Senior)",
+      "company": "Somewhere (via RVC)",
+      "category": "WordPress & Web",
+      "locationType": "Remote",
+      "salary": "$2,500 - $3,000/month",
+      "details": "live-verified OPEN 2026-12-10 on RVC, published 2 Dec 2026, fully remote (Global), full-time, 8am-5pm EST (7pm-4am Dhaka); WordPress/PHP, Shopify/Drupal a bonus; agency client websites",
+      "url": "https://app.rvc.global/vacancy/view/somewhere-wordpress-developer-18763-715621",
+      "status": "open",
+      "id": 1222
     }
   ]
 }
