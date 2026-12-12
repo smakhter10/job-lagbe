@@ -15360,6 +15360,30 @@
       "url": "https://remotive.com/remote/jobs/customer-service/customer-success-manager-6867315",
       "status": "open",
       "id": 1292
+    },
+    {
+      "id": 1293,
+      "dateFound": "2026-12-12",
+      "title": "Online Tutor — Mathematics, Physics, Chemistry (GCSE / IGCSE / A-Level)",
+      "company": "Adeyemi Academy",
+      "category": "Teaching",
+      "locationType": "Remote",
+      "salary": "Set your own rate (typical £15/hr KS3 to £75/hr A-Level Further Maths); commission 20% first 50 hours, dropping to 5% after 250 hours",
+      "details": "Remote worldwide, part-time/full-time, choose your hours, weekly payouts. GCSE/IGCSE/A-Level Maths, Physics, Chemistry in demand. Tutors outside UK need country-equivalent background check (e.g. police clearance) and two references.",
+      "url": "https://adeyemiacademy.co.uk/become-a-tutor",
+      "status": "open"
+    },
+    {
+      "id": 1294,
+      "dateFound": "2026-12-12",
+      "title": "Online Science Tutor — Physics & Chemistry (IGCSE / A-Level)",
+      "company": "The Vector Academy",
+      "category": "Teaching",
+      "locationType": "Remote",
+      "salary": null,
+      "details": "Remote part-time, teach from home on Google Meet; IGCSE Physics/Chemistry and A-Level; evenings & weekends Indian time; students in India & the Gulf; paid per class, rate agreed upfront; 1+ year tutoring experience preferred; Bangladesh eligibility unconfirmed — no country restriction stated.",
+      "url": "https://thevectoracademy.in/teach-science-online/",
+      "status": "check"
     }
   ]
 }
