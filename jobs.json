@@ -16212,6 +16212,42 @@
       "details": "100% remote global, not available inside US, no US sponsorship; US time zones Mon-Fri (Dhaka nights); published 3 Dec 2026, no deadline; hospitality sector",
       "url": "https://careers.kula.ai/avantstay/70049",
       "status": "open"
+    },
+    {
+      "id": 1364,
+      "dateFound": "2026-12-13",
+      "title": "Online IGCSE Tutor — Mathematics & Sciences (Cambridge / Edexcel)",
+      "company": "IGCSE Tutoring",
+      "category": "Teaching",
+      "locationType": "Remote",
+      "salary": null,
+      "details": "Remote, part-time/freelance; Cambridge IGCSE & Pearson Edexcel International GCSE, 90-min lessons, students mainly at international schools across Europe; salary not listed (you state expected USD fee per 90-min lesson); no deadline listed; Bangladesh eligibility unconfirmed — application asks city/country",
+      "url": "https://www.igcsetutoring.com/careers",
+      "status": "open"
+    },
+    {
+      "id": 1365,
+      "dateFound": "2026-12-13",
+      "title": "Online Mathematics Tutor — GCSE / IGCSE / A-Level / International A-Level",
+      "company": "eClassroom",
+      "category": "Teaching",
+      "locationType": "Remote",
+      "salary": null,
+      "details": "Remote, flexible; GCSE, iGCSE, A-Level, Further Maths and Pearson Edexcel International A-Level Mathematics; students in UK & UAE; salary not listed; no deadline listed; Bangladesh eligibility unconfirmed — no tutor location restriction stated",
+      "url": "https://www.eclassroom.org.uk/become-a-tutor",
+      "status": "open"
+    },
+    {
+      "id": 1366,
+      "dateFound": "2026-12-13",
+      "title": "Online Tutor — IGCSE / A Level Mathematics, Physics, Chemistry",
+      "company": "TutorPapa",
+      "category": "Teaching",
+      "locationType": "Remote",
+      "salary": null,
+      "details": "Remote, freelance; Cambridge IGCSE, Edexcel International GCSE and AS/A Level Maths, Physics, Chemistry; students worldwide; salary not listed; no deadline listed; Bangladesh eligibility unconfirmed — platform is India-based and mentions tutors in India; requires 2+ years teaching, ID/qualification/background verification and demo lesson",
+      "url": "https://www.tutorpapa.com/blog/ib-igcse-online-tutor-jobs",
+      "status": "open"
     }
   ]
 }
