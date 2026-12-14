@@ -17100,6 +17100,42 @@
       "details": "Fully remote async, APAC-prioritised, work from anywhere; ongoing applications; verified via startup.jobs copy, original application page not located.",
       "url": "https://startup.jobs/associate-customer-success-manager-apac-remote-6951971",
       "status": "check"
+    },
+    {
+      "id": 1438,
+      "dateFound": "2026-12-14",
+      "title": "Online Tutor — Mathematics, Physics, Chemistry (IGCSE / O-Level / A-Level)",
+      "company": "Online Bright Academy",
+      "category": "Teaching",
+      "locationType": "Remote",
+      "salary": null,
+      "details": "Remote, part-time/freelance (hours not stated); IGCSE/O-Level/A-Level Maths, Physics, Chemistry; salary not listed; no deadline stated; Bangladesh eligibility unconfirmed — site says students worldwide, tutor location not stated; educator careers link on homepage",
+      "url": "https://onlinebrightacademy.com/",
+      "status": "check"
+    },
+    {
+      "id": 1439,
+      "dateFound": "2026-12-14",
+      "title": "Online Tutor — Maths & Sciences (GCSE / IGCSE / A-Level)",
+      "company": "Study 1-2-1 (Study 121)",
+      "category": "Teaching",
+      "locationType": "Remote",
+      "salary": null,
+      "details": "Remote (online interest indicated in application), flexible; GCSE/IGCSE/A-Level Maths and Sciences incl. Physics/Chemistry; salary not listed; no deadline stated; Bangladesh eligibility unconfirmed — UK-based organisation, location restriction not stated",
+      "url": "http://study121.com/become-a-tutor/",
+      "status": "check"
+    },
+    {
+      "id": 1440,
+      "dateFound": "2026-12-14",
+      "title": "GCSE/A-Level Tutor — Chemistry",
+      "company": "Taylor Tuition",
+      "category": "Teaching",
+      "locationType": "Remote",
+      "salary": null,
+      "details": "Remote/hybrid, freelance contractor; GCSE/IGCSE/A-Level Chemistry; salary not listed; published 10 Dec 2026, no deadline stated; Bangladesh eligibility unconfirmed — lessons may be online or in person",
+      "url": "https://www.tes.com/jobs/vacancy/gcse-a-level-tutor-chemistry-remote-hybrid-2367416",
+      "status": "check"
     }
   ]
 }
