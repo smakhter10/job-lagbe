@@ -19152,6 +19152,66 @@
       "details": "Contract-to-hire, 1-3 months, 20-40 hrs/week; freelancer location preference worldwide; published 15 Dec 2026; Apply Now shown, rate to be proposed by applicant.",
       "url": "https://remotenex.us/remote-jobs/expert-shopify-developer-needed-full-store-build-from-scratch-design-dev-cro-seo-va-suppor",
       "status": "check"
+    },
+    {
+      "id": 1609,
+      "dateFound": "2026-12-17",
+      "title": "Software Sales Executive",
+      "company": "Shohoz Software",
+      "category": "Client & Business",
+      "locationType": "Bangladesh",
+      "salary": null,
+      "details": "Merul Badda, Dhaka, work at office, full-time; salary negotiable (no figure); published 14 Dec 2026, deadline 24 Dec 2026; 2-5 years software sales, demos/proposals/negotiation/CRM; monthly sales-target role.",
+      "url": "https://bdjobs.com/h/details/1567655",
+      "status": "open"
+    },
+    {
+      "id": 1610,
+      "dateFound": "2026-12-17",
+      "title": "Sales & Growth Executive",
+      "company": "AgamiSoft Ltd.",
+      "category": "Client & Business",
+      "locationType": "Bangladesh",
+      "salary": null,
+      "details": "Purana Paltan, Dhaka, office & field-based, full-time; salary negotiable plus incentives; deadline 17 Dec 2026 (today); 1-3 years, CSE listed; apply career@agamisoft.com.",
+      "url": "https://www.linkedin.com/jobs/view/sales-growth-executive-immediate-hiring-at-agamisoft-ltd-4500942717",
+      "status": "check"
+    },
+    {
+      "id": 1611,
+      "dateFound": "2026-12-17",
+      "title": "Tech Lead / Senior Full-Stack Engineer",
+      "company": "BizMappers Ltd.",
+      "category": "WordPress & Web",
+      "locationType": "Bangladesh",
+      "salary": "BDT 50,000-70,000 (negotiable)",
+      "details": "Adabor, Dhaka, on-site 10am-7pm, Fri + alternate Sat weekend; 3-5 years custom WordPress plugin/PHP/API; FLAG conflicting deadlines on posting (10 Sep 2026 body vs 19 Dec 2026 footer) — confirm before applying.",
+      "url": "https://www.linkedin.com/jobs/view/tech-lead-senior-full-stack-engineer-at-nextjobz-4499998802",
+      "status": "check"
+    },
+    {
+      "id": 1612,
+      "dateFound": "2026-12-17",
+      "title": "Business Development Executive",
+      "company": "Bettersource",
+      "category": "Client & Business",
+      "locationType": "Remote",
+      "salary": null,
+      "details": "Remote worldwide, open to candidates from all countries; full-time, AU/NZ clients, hours not stated; salary not listed plus uncapped commission; apply before 30 Jan 2027; 1-2 years sales/customer service.",
+      "url": "https://himalayas.app/companies/bettersource/jobs/business-development-executive?utm_source=api",
+      "status": "open"
+    },
+    {
+      "id": 1613,
+      "dateFound": "2026-12-17",
+      "title": "Solutions Engineer",
+      "company": "TensorPass",
+      "category": "WordPress & Web",
+      "locationType": "Remote",
+      "salary": null,
+      "details": "Remote worldwide, open to candidates from all countries; WordPress/Shopify client delivery; salary not listed, equity only stated — confirm pay; apply before 8 Jan 2027.",
+      "url": "https://himalayas.app/companies/tensorpass/jobs/solutions-engineer?utm_source=api",
+      "status": "check"
     }
   ]
 }
